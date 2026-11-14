@@ -6,23 +6,23 @@ import com.codoid.products.fillo.Fillo;
 import com.codoid.products.fillo.Recordset;
 
 public class FilloUtil {
-    public static String FILEPATH = System.getProperty("user.dir") + "/src/main/java/Resources/TD.xlsx";
 
+    public static String filepath=System.getProperty("user.dir")+ "/src/main/java/Resources/TD.xlsx";
 
-    public static String fetchDataFromXLSX(String sheetName, String id, String fieldName) throws FilloException {
-        String value = null;
-        Fillo fillo = new Fillo();
-        Connection connection = fillo.getConnection(FILEPATH);
-        String query = "Select * from " + sheetName + " " + " where ID='" + id + "'";
+    public static String fetchdatafromxlsx(String Sheetname,String id,String fieldname) throws FilloException {
+      String value=null;
+      Fillo fillo=new Fillo();
+      Connection connection=fillo.getConnection(filepath);
+      String query= "Select * from " + Sheetname + " " + "where ID='"+ id + "'";
+      Recordset recordset=connection.executeQuery(query);
+      while (recordset.next())
+      {
+          value= recordset.getField(fieldname);
+      }
 
-        Recordset recordset = connection.executeQuery(query);
-        while (recordset.next()) {
-            value = recordset.getField(fieldName);
-        }
-        recordset.close();
-        connection.close();
-        return value;
-
+      recordset.close();
+      connection.close();
+      return value;
     }
 
 }

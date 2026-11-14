@@ -4,13 +4,16 @@ import Utils.UtilExcel;
 import org.testng.annotations.Test;
 
 public class LoginwithDDT {
-    @Test(dataProvider = "getData", dataProviderClass = UtilExcel.class)
-    public void testLoginData(String username, String password) {
-        System.out.println("UserName- " + username);
-        System.out.println("Password - " + password);
+
+    @Test(dataProvider = "getdata",dataProviderClass = UtilExcel.class)
+    public void testlogins(String Username, String Password)
+    {
+        System.out.println("Username "+Username);
+        System.out.println("Password "+Password);
+    }
+
         // Rest Assured code
         //From util class reading the excel file
 
     }
 
-}

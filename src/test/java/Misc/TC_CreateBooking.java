@@ -17,7 +17,6 @@ import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
     public class TC_CreateBooking extends BaseTest {
 
-
         @Test(groups = {"stage","P0"})
         @Owner("Pramod")
         @Severity(SeverityLevel.CRITICAL)
@@ -28,12 +27,12 @@ import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
             // Call the Assertion Block
             payloadManager = new PayloadManager();
             actions = new AssertActions();
-            requestSpecification.basePath(APIConstants.CREATE_BOOKING);
-            response = RestAssured.given().spec(requestSpecification)
-                    .when().body(payloadManager.createBookingPayload()).post();
-            validatableResponse = response.then().log().all();
-            validatableResponse.statusCode(200);
-            BookingResponse bookingResponse = payloadManager.JsonToBookingResponse(response.asString());
+            req.basePath(APIConstants.CREATE_BOOKING);
+            res = RestAssured.given().spec(req)
+                    .when().body(payloadManager.createpayload()).post();
+            var = res.then().log().all();
+            var.statusCode(200);
+            BookingResponse bookingResponse = payloadManager.JsonTobookingresponse(res.asString());
             assertThat(bookingResponse.getBookingid().toString()).isNotEmpty().isNotNull();
         }
 
@@ -42,13 +41,15 @@ import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
         public void testCreateBooking2_Negative() throws JsonProcessingException {
             payloadManager = new PayloadManager();
             actions = new AssertActions();
-            requestSpecification.basePath(APIConstants.CREATE_BOOKING);
-            response = RestAssured.given().spec(requestSpecification)
+            req.basePath(APIConstants.CREATE_BOOKING);
+            res = RestAssured.given().spec(req)
                     .when().body("").post();
-            validatableResponse = response.then().log().all();
-            validatableResponse.statusCode(500);
+            var = res.then().log().all();
+            var.statusCode(500);
 
         }
 
     }
+
+
 

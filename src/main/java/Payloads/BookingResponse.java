@@ -4,15 +4,8 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 
-@JsonInclude(JsonInclude.Include.NON_NULL)
-@JsonPropertyOrder({
-        "bookingid",
-        "booking"
-})
-public class BookingResponse {
 
-    private Integer bookingid;
-    private Booking booking;
+public class BookingResponse {
 
     public Integer getBookingid() {
         return bookingid;
@@ -29,4 +22,9 @@ public class BookingResponse {
     public void setBooking(Booking booking) {
         this.booking = booking;
     }
+
+    private Integer bookingid;
+    private Booking booking;
+
+
 }

@@ -12,85 +12,74 @@ import org.testng.annotations.Test;
 import org.apache.logging.log4j.LogManager;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
+public class TC_Integration extends BaseTest {
 
-    public class TC_Integration extends BaseTest {
-        String token;
-        String bookingId;
-        String bookingIdFromPojo;
+    String token;
+    String bookingid;
+    String bookingidfrompojo;
 
-        // Create a Booking
-        // Update the Booking with Token and Booking ID - How to pass the variables from one test to another.
-        // 1. Auth - API Key
-        // Cookie Based Auth Side.
-        // OAuth 2.0 - Method how you can use the OAuth 2.0
-        // Delete Also
+    // Get a Token - Extract the Token
+
+    private static final Logger log = LogManager.getLogger(TC_Integration.class);
 
 
+    // Create a Booking
+    @Test(groups = "P0")
+    public void testCreateBooking() throws JsonProcessingException {
+        token = getToken();
+        assertThat(token).isNotNull().isNotEmpty();
 
-        // Get a Token - Extract the Token
+        req.basePath(APIConstants.CREATE_BOOKING);
+        res = RestAssured.given().spec(req)
+                .when().body(payloadManager.createpayload()).post();
+        var = res.then().log().all();
+        jsonPath = JsonPath.from(res.asString());
+        var.statusCode(200);
 
-        private static final Logger log = LogManager.getLogger(TC_Integration.class);
+        //direct extraction from json
+        bookingid = jsonPath.getString("bookingid");
 
-
-        // Create a Booking
-        @Test(groups = "P0")
-        public void testCreateBooking() throws JsonProcessingException {
-            token = getToken();
-            assertThat(token).isNotNull().isNotEmpty();
-
-            requestSpecification.basePath(APIConstants.CREATE_BOOKING);
-            response = RestAssured.given().spec(requestSpecification)
-                    .when().body(payloadManager.createBookingPayload()).post();
-            validatableResponse = response.then().log().all();
-            jsonPath = JsonPath.from(response.asString());
-            validatableResponse.statusCode(200);
-            // Direct Extraction from json Path
-            bookingId = jsonPath.getString("bookingid");
-            // Booking Response Class
-            BookingResponse bookingResponse = payloadManager.JsonToBookingResponse(response.asString());
-            bookingIdFromPojo = bookingResponse.getBookingid().toString();
-            log.info("This is My Booking ID"+bookingIdFromPojo);
-            assertThat(bookingId).isNotNull().isNotEmpty();
-
-        }
-
-
+        //bookingresponse class
+        BookingResponse bookingresponse = payloadManager.JsonTobookingresponse(res.asString());
+        bookingidfrompojo = bookingresponse.getBookingid().toString();
+        log.info("This is my bookingid: " + bookingidfrompojo);
+        assertThat(bookingid).isNotNull().isNotEmpty();
+    }
         //Update the Booking with Token and Booking ID
-        @Test(groups = "P0", dependsOnMethods = {"testCreateBooking"})
-        public void testUpdateBooking() throws JsonProcessingException {
-            requestSpecification.basePath(APIConstants.UPDATE_BOOKING + "/" + bookingId);
-            response = RestAssured.given().spec(requestSpecification).cookie("token",token)
-                    .when().body(payloadManager.createUpdatedBookingPayload()).put();
-            validatableResponse = response.then().log().all();
-            //validatableResponse.body("firstname", Matchers.is("Lucky"));
+        @Test(groups = "P0",dependsOnMethods = "testCreateBooking")
+        public void testupdatebooking() throws JsonProcessingException {
+            req.basePath(APIConstants.UPDATE_BOOKING+ "/" +bookingid);
+            res=RestAssured.given().spec(req).cookie("token",token).when().body(payloadManager.updatebookingpayload()).put();
+            var=res.then().log().all();
 
-            Booking bookingResponse = payloadManager.JsonToBooking(response.asString());
-            assertThat(bookingResponse.getFirstname()).isEqualTo("Lucky").isNotNull();
-            assertThat(bookingResponse.getLastname()).isNotNull();
-            assertThat(bookingResponse.getDepositpaid()).isNotNull();
-            assertThat(bookingResponse.getBookingdates().getCheckin()).isNotNull();
-            assertThat(bookingResponse.getBookingdates().getCheckout()).isNotEmpty();
-
-        }
-
-        // Delete Also
-        @Test(groups = "P0",dependsOnMethods = {"testUpdateBooking"})
-        public void testDeleteCreatedBooking(){
-            requestSpecification.basePath(APIConstants.UPDATE_BOOKING + "/" + bookingId).cookie("token",token);
-            validatableResponse = RestAssured.given().spec(requestSpecification)
-                    .when().delete().then().log().all();
-            validatableResponse.statusCode(201);
-        }
-
-        @Test(groups = "P0",dependsOnMethods = {"testDeleteCreatedBooking"})
-        public void testDeleteBooking_ByGet(){
-            requestSpecification.basePath(APIConstants.UPDATE_BOOKING+"/"+bookingId);
-            response = RestAssured.given().spec(requestSpecification)
-                    .when().get();
-            validatableResponse = response.then().log().all();
-            validatableResponse.statusCode(404);
-        }
-
+            Booking bookingresponse= payloadManager.JsonTobooking(res.asString());
+            assertThat(bookingresponse.getFirstname()).isEqualTo("Abhilash").isNotNull();
+            assertThat(bookingresponse.getLastname()).isNotNull();
+            assertThat(bookingresponse.getDepositpaid()).isNotNull();
+            assertThat(bookingresponse.getBookingdates().getCheckin()).isNotNull();
+            assertThat(bookingresponse.getBookingdates().getCheckout()).isNotEmpty();
 
     }
+        @Test(groups = "P0",dependsOnMethods = {"testupdatebooking"})
+        public void testdeletebooking()
+        {
+            req.basePath(APIConstants.UPDATE_BOOKING+ "/" +bookingid).cookie("token",token);
+            res=RestAssured.given().spec(req).when().delete();
+            var=res.then().log().all();
+            var.statusCode(201);
+        }
+
+        @Test(groups ="P0",dependsOnMethods = {"testdeletebooking"})
+        public void fetchdeletebooking()
+        {
+            req.basePath(APIConstants.UPDATE_BOOKING+ "/" +bookingid);
+            res=RestAssured.given().spec(req).when().get();
+            var=res.then().log().all();
+            var.statusCode(404);
+        }
+}
+
+
+
+
 

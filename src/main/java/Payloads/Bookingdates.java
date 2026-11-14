@@ -6,39 +6,27 @@ import com.fasterxml.jackson.annotation.*;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-@JsonInclude(JsonInclude.Include.NON_NULL)
-@JsonPropertyOrder({
-        "checkin",
-        "checkout"
-})
+
 
 //This is a nested class inside the booking representing check-in and check-out dates
 public class Bookingdates {
 
+    public String getCheckin() {
+        return checkin;
+    }
 
-private String checkin;
-private String checkout;
-@JsonIgnore
-private Map<String, Object> additionalProperties = new LinkedHashMap<String, Object>();
+    public void setCheckin(String checkin) {
+        this.checkin = checkin;
+    }
 
-@JsonProperty("checkin")
-public String getCheckin() {
-    return checkin;
-}
+    public String getCheckout() {
+        return checkout;
+    }
 
-@JsonProperty("checkin")
-public void setCheckin(String checkin) {
-    this.checkin = checkin;
-}
+    public void setCheckout(String checkout) {
+        this.checkout = checkout;
+    }
 
-@JsonProperty("checkout")
-public String getCheckout() {
-    return checkout;
-}
-
-@JsonProperty("checkout")
-public void setCheckout(String checkout) {
-    this.checkout = checkout;
-}
-
+    private String checkin;
+    private String checkout;
 }
