@@ -124,5 +124,29 @@
       <version>4.1.2</version>
     </dependency>
 
+    <!-- Cucumber Java: Required for @Given, @When and @Then -->
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-java</artifactId>
+      <version>7.20.1</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/io.cucumber/cucumber-testng -->
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-testng</artifactId>
+      <version>7.20.1</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <!-- Allure Cucumber Reporting -->
+    <dependency>
+      <groupId>io.qameta.allure</groupId>
+      <artifactId>allure-cucumber7-jvm</artifactId>
+      <version>2.29.1</version>
+      <scope>test</scope>
+    </dependency>
+
   </dependencies>
 </project>

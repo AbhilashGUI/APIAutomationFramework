@@ -5,22 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d666a5f9-d4d1-413a-9e07-61c760fcd397" name="Changes" comment="Working Framework">
+      <change afterPath="$PROJECT_DIR$/src/test/java/Hooks/hooks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/Hooks/hooks2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/Hooks/hooks3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/Hooks/hooks4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/runners/Testrunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/runners/Testrunner2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/runners/Testrunner3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/runners/Testrunner4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/Create_Delete_Getbooking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/Create_PartialUpdate_Getbooking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/Create_Update_Getbooking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/CreateandGetbooking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/Booking.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/Deletebooking.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/Partialupdatebooking.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/Updatebooking.feature" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Endpoints/APIConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Endpoints/APIConstants.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Modules/PayloadManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Modules/PayloadManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Payloads/Auth.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Payloads/Auth.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Payloads/Booking.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Payloads/Booking.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Payloads/BookingResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Payloads/BookingResponse.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Payloads/Bookingdates.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Payloads/Bookingdates.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Utils/FakerUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Utils/FakerUtil.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Utils/FilloUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Utils/FilloUtil.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Utils/PropertyReaderUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Utils/PropertyReaderUtil.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Utils/UtilExcel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Utils/UtilExcel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Actions/AssertActions.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Actions/AssertActions.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Base/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Base/BaseTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/CRUD/TC_Integration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/CRUD/TC_Integration.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/DDT/LoginwithDDT.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/DDT/LoginwithDDT.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Misc/TC_CreateBooking.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Misc/TC_CreateBooking.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,43 +50,49 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [deploy].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [install].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [site].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [test].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [validate].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.APIAutomationFramework [verify].executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;SONARLINT_PRECOMMIT_ANALYSIS&quot;: &quot;true&quot;,
-    &quot;TestNG.LoginwithDDT.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.LoginwithDDT.testLoginData.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.LoginwithDDT.testlogins.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_CREATE_BOOKING.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_CreateBooking.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_Integration.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_Integration.testCreateBooking.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_Integration.testDeleteBooking_ByGet.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_Integration.testDeleteCreatedBooking.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_Integration.testUpdateBooking.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Abhilash Sharma/IdeaProjects/APIAutomationFramework/src/main/java/Resources&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Cucumber Java.Scenario: Create the booking,update it and then retrieve the updated booking details.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.APIAutomationFramework [clean].executor": "Run",
+    "Maven.APIAutomationFramework [compile].executor": "Run",
+    "Maven.APIAutomationFramework [deploy].executor": "Run",
+    "Maven.APIAutomationFramework [install].executor": "Run",
+    "Maven.APIAutomationFramework [package].executor": "Run",
+    "Maven.APIAutomationFramework [site].executor": "Run",
+    "Maven.APIAutomationFramework [test].executor": "Run",
+    "Maven.APIAutomationFramework [validate].executor": "Run",
+    "Maven.APIAutomationFramework [verify].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
+    "TestNG.LoginwithDDT.executor": "Run",
+    "TestNG.LoginwithDDT.testLoginData.executor": "Run",
+    "TestNG.LoginwithDDT.testlogins.executor": "Run",
+    "TestNG.TC_CREATE_BOOKING.executor": "Run",
+    "TestNG.TC_CreateBooking.executor": "Run",
+    "TestNG.TC_Integration.executor": "Run",
+    "TestNG.TC_Integration.testCreateBooking.executor": "Run",
+    "TestNG.TC_Integration.testDeleteBooking_ByGet.executor": "Run",
+    "TestNG.TC_Integration.testDeleteCreatedBooking.executor": "Run",
+    "TestNG.TC_Integration.testUpdateBooking.executor": "Run",
+    "TestNG.Testrunner.executor": "Debug",
+    "TestNG.Testrunner2.executor": "Run",
+    "TestNG.Testrunner3.executor": "Run",
+    "TestNG.Testrunner4.executor": "Run",
+    "TestNG.aTestrunner.executor": "Run",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Abhilash Sharma/IdeaProjects/APIAutomationFramework/src/main/java/Resources",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "advanced.settings"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Abhilash Sharma\IdeaProjects\APIAutomationFramework\src\main\java\Resources" />
@@ -93,17 +101,37 @@
       <recent name="C:\Users\Abhilash Sharma\IdeaProjects\APIAutomationFramework\src\main\java\Resources" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.TC_Integration">
-    <configuration name="LoginwithDDT" type="TestNG" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="TestNG.Testrunner4">
+    <configuration name="Scenario: Create the booking,update it and then retrieve the updated booking details" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="5" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/Updatebooking.feature" />
+      <option name="GLUE" value="stepdefinitions Hooks" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
       <module name="APIAutomationFramework" />
+      <option name="NAME_FILTER" value="^Create the booking\,update it and then retrieve the updated booking details$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin org.jetbrains.plugins.cucumber.java.run.CucumberJvm5SMFormatter --name &quot;^Create the booking\,update it and then retrieve the updated booking details$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Create the booking,update it and then retrieve the updated booking details" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="DDT.*" />
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="DDT" />
-      <option name="MAIN_CLASS_NAME" value="DDT.LoginwithDDT" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Testrunner" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APIAutomationFramework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="runners.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="runners" />
+      <option name="MAIN_CLASS_NAME" value="runners.Testrunner" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -111,52 +139,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LoginwithDDT.testLoginData" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="Testrunner2" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="APIAutomationFramework" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="DDT.*" />
+          <option name="PATTERN" value="runners.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="DDT" />
-      <option name="MAIN_CLASS_NAME" value="DDT.LoginwithDDT" />
-      <option name="METHOD_NAME" value="testLoginData" />
-      <option name="TEST_OBJECT" value="METHOD" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="LoginwithDDT.testlogins" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="APIAutomationFramework" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="DDT.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="DDT" />
-      <option name="MAIN_CLASS_NAME" value="DDT.LoginwithDDT" />
-      <option name="METHOD_NAME" value="testlogins" />
-      <option name="TEST_OBJECT" value="METHOD" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="TC_CreateBooking" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="APIAutomationFramework" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Misc.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="Misc" />
-      <option name="MAIN_CLASS_NAME" value="Misc.TC_CreateBooking" />
+      <option name="PACKAGE_NAME" value="runners" />
+      <option name="MAIN_CLASS_NAME" value="runners.Testrunner2" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -164,16 +156,33 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TC_Integration" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="Testrunner3" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="APIAutomationFramework" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="CRUD.*" />
+          <option name="PATTERN" value="runners.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="CRUD" />
-      <option name="MAIN_CLASS_NAME" value="CRUD.TC_Integration" />
+      <option name="PACKAGE_NAME" value="runners" />
+      <option name="MAIN_CLASS_NAME" value="runners.Testrunner3" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Testrunner4" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APIAutomationFramework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="runners.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="runners" />
+      <option name="MAIN_CLASS_NAME" value="runners.Testrunner4" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -183,11 +192,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="TestNG.TC_Integration" />
-        <item itemvalue="TestNG.LoginwithDDT.testlogins" />
-        <item itemvalue="TestNG.LoginwithDDT" />
-        <item itemvalue="TestNG.TC_CreateBooking" />
-        <item itemvalue="TestNG.LoginwithDDT.testLoginData" />
+        <item itemvalue="TestNG.Testrunner4" />
+        <item itemvalue="TestNG.Testrunner3" />
+        <item itemvalue="Cucumber Java.Scenario: Create the booking,update it and then retrieve the updated booking details" />
+        <item itemvalue="TestNG.Testrunner2" />
+        <item itemvalue="TestNG.Testrunner" />
       </list>
     </recent_temporary>
   </component>
@@ -272,7 +281,15 @@
       <option name="project" value="LOCAL" />
       <updated>1786974043915</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Working Framework">
+      <option name="closed" value="true" />
+      <created>1794667947114</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1794667947114</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
