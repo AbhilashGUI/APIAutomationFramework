@@ -51,6 +51,7 @@ public class TC_Integration extends BaseTest {
             req.basePath(APIConstants.UPDATE_BOOKING+ "/" +bookingid);
             res=RestAssured.given().spec(req).cookie("token",token).when().body(payloadManager.updatebookingpayload()).put();
             var=res.then().log().all();
+            var.statusCode(200);
 
             Booking bookingresponse= payloadManager.JsonTobooking(res.asString());
             assertThat(bookingresponse.getFirstname()).isEqualTo("Abhilash").isNotNull();

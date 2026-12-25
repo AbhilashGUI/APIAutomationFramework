@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="All Test Suite">
-    <test verbose="2" preserve-order="true"
-          name="C:/Users/Abhilash Sharma/IdeaProjects/APIAutomationFramework/src/test/java/runners/Testrunner.java">
-        <classes/>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Automation Suite">
+    <test name="CRUD Integration Tests">
+        <classes>
+            <class name="CRUD.TC_Integration"/>
+        </classes>
     </test>
 </suite>

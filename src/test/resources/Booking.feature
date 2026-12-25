@@ -15,4 +15,3 @@ Feature: Booking API Automation
     And the booking details should match the submitted data
 
 
-
