@@ -5,18 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d666a5f9-d4d1-413a-9e07-61c760fcd397" name="Changes" comment="Working Framework">
-      <change afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/32acc3dc-829e-4216-8d2c-86700f92d84f-result.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/34d431f7-eb46-49cb-8aef-f222997f2fb9-container.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/396e9c6f-d3aa-4ab2-a451-a4f54df64ea8-result.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/4327e89d-b345-442e-bbce-a833250dc4d9-container.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/79cde3be-9346-4a9d-af22-39e05a8ed05d-container.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/8e47c0bb-04b9-4b1e-871c-a2c157a56ae2-container.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/b7a47925-0c47-4476-a203-248bcb469a04-result.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/c33e5319-a4b8-4f60-979c-55bd3d7fbe34-container.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/e4321f42-a216-4f4e-b233-31494804e277-result.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/allure-results/fc148797-d2bb-42f5-bf57-4c105edd595a-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jenkinsfile" beforeDir="false" afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

@@ -12,7 +12,8 @@ pipeline {
 
         stage('Environment Setup') {
             steps {
-                echo 'Checking Java and Maven environment'
+                bat 'java -version'
+                bat 'mvn -version'
             }
         }
 
