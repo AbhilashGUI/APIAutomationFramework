@@ -38,7 +38,7 @@ pipeline {
 
         stage('Publish Reports') {
             steps {
-                echo 'Publishing Allure and TestNG reports'
+               testNG reportFilenamePattern: '**/target/surefire-reports/testng-results.xml'
             }
         }
     }
