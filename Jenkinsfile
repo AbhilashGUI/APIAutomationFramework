@@ -39,6 +39,12 @@ pipeline {
         stage('Publish Reports') {
             steps {
                testNG reportFilenamePattern: '**/target/surefire-reports/testng-results.xml'
+
+               allure commandline: 'ALLURE_HOME',
+                              includeProperties: false,
+                              jdk: '',
+                              resultPolicy: 'LEAVE_AS_IS',
+                              results: [[path: 'allure-results']]
             }
         }
     }
