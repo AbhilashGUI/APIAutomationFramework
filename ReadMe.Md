@@ -27,26 +27,26 @@ Run
 ## Basic Create Test
 mvn clean test
 
-## Integration Test (Create BookinG and Create Token , Update and Delete Booking)
+## Integration Test (Create Booking and Create Token , Update and Delete Booking)
 
 mvn clean test -DsuiteXmlFile=testng-integration.xml
 
 
 #### Try these Cases also
 
-POSTMAN Assignments
- Assignment  1
+POSTMAN Assignments 
+Assignment  1
 
-Create the Collections for the This Test cases :
+Create the Collections for this Test cases :
 
 App - Restful Booker with(Auth)
 
-1. Create a Booking, Update the Booking Name, Get the Booking by Id and verify.
-2.  Create a Booking, Delete the Booking with Id and Verify using GET request that it should not exist.
+1. Create a Booking, Update the Booking Name, Get the Booking by id and verify.
+2.  Create a Booking, Delete the Booking with id and Verify using GET request that it should not exist.
 3. Get an Existing Booking from Get All Bookings Ids , Update a Booking and Verify using GET by id.
 4. Create a BOOKING, Delete It
 5. Invalid Creation - enter a wrong payload or Wrong JSON.
-6. Trying to Update on a Delete Id
+6. Trying to Update on a Delete id
 
 
 Test for the Single Req
@@ -71,7 +71,7 @@ Should - Hard it should happen (1%)
 
 Assignments 2
 
-Full CRUD Test cases for the Github Repo API with Integration Scenarios
+Full CRUD Test cases for the GitHub Repo API with Integration Scenarios
 
 1. Create a Test Cases on Template.
 2. Submit the Postman Collection with Test cases Added
@@ -93,4 +93,8 @@ On Assignment Tab.
 
 Assignments 5
 
-Add JSON Schema Validation for POST, PUT Request for the Restful BOOker.
+Add JSON Schema Validation for POST, PUT Request for the Restful Booker. 
+
+
+CI Integration: Jenkins GitHub Webhook configured successfully.
+
