@@ -29,7 +29,10 @@ pipeline {
 
         stage('Execute API Tests') {
             steps {
-                echo 'Executing RestAssured API tests'
+                bat '''
+                            if exist allure-results rmdir /s /q allure-results
+                            mvn clean test -Dsurefire.suiteXmlFiles=testng.xml
+                        '''
             }
         }
 
