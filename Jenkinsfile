@@ -2,6 +2,13 @@
 pipeline {
     agent any
 
+    environment {
+        JAVA_HOME = 'C:/Program Files/Java/jdk-21'
+        MAVEN_HOME = 'C:/Users/Abhilash Sharma/Maven/apache-maven-3.10.3'
+
+        PATH = "C:/Program Files/Java/jdk-21/bin;C:/Users/Abhilash Sharma/Maven/apache-maven-3.10.3/bin;${env.PATH}"
+    }
+
     stages {
 
         stage('Checkout') {
@@ -12,7 +19,10 @@ pipeline {
 
         stage('Environment Setup') {
             steps {
+                bat 'echo Checking Java version'
                 bat 'java -version'
+
+                bat 'echo Checking Maven version'
                 bat 'mvn -version'
             }
         }
