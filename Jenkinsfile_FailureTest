@@ -27,16 +27,22 @@ pipeline {
         stage('Execute API Tests') {
             steps {
                 bat '''
-                            if exist allure-results rmdir /s /q allure-results
-                            mvn clean test -Dsurefire.suiteXmlFiles=testng.xml
-                        '''
-
-
+                    if exist allure-results rmdir /s /q allure-results
+                    mvn clean test -Dsurefire.suiteXmlFiles=testng.xml
+                '''
             }
         }
     }
 
     post {
+        success {
+            echo 'Pipeline completed successfully!'
+        }
+
+        failure {
+            echo 'Pipeline failed. Please check the console output.'
+        }
+
         always {
             echo 'Publishing TestNG and Allure reports'
 
@@ -47,19 +53,8 @@ pipeline {
                    jdk: '',
                    resultPolicy: 'LEAVE_AS_IS',
                    results: [[path: 'allure-results']]
+
+            echo 'Pipeline execution has finished.'
         }
-    }
-}
-post {
-    success {
-        echo 'Pipeline completed successfully!'
-    }
-
-    failure {
-        echo 'Pipeline failed. Please check the console output.'
-    }
-
-    always {
-        echo 'Pipeline execution has finished.'
     }
 }
