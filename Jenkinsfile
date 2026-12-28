@@ -54,3 +54,18 @@ stage('Build') {
         }
     }
 }
+
+ post {
+        success {
+            echo 'Pipeline completed successfully!'
+        }
+
+        failure {
+            echo 'Pipeline failed. Please check the console output.'
+        }
+
+        always {
+            echo 'Pipeline execution has finished.'
+        }
+    }
+}  // End of pipeline
