@@ -27,11 +27,16 @@ pipeline {
             }
         }
 
+stage('Build') {
+    steps {
+        bat 'mvn clean compile'
+    }
+}
         stage('Execute API Tests') {
             steps {
                 bat '''
                             if exist allure-results rmdir /s /q allure-results
-                            mvn clean test -Dsurefire.suiteXmlFiles=testng.xml
+                            mvn test -Dsurefire.suiteXmlFiles=testng.xml
                         '''
             }
         }
