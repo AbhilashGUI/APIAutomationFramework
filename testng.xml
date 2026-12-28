@@ -2,9 +2,9 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
 <suite name="API Automation Suite">
-    <test name="CRUD Integration Tests">
+    <test name="Positive CRUD Integration Tests">
         <classes>
-            <class name="CRUD.TC_Integration"/>
+            <class name="CRUD.TC_Integration_Positive"/>
         </classes>
     </test>
 </suite>
