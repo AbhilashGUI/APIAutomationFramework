@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d666a5f9-d4d1-413a-9e07-61c760fcd397" name="Changes" comment="Working Framework">
-      <change afterPath="$PROJECT_DIR$/Jenkinsfile_FailureTest" afterDir="false" />
-    </list>
+    <list default="true" id="d666a5f9-d4d1-413a-9e07-61c760fcd397" name="Changes" comment="Working Framework" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
