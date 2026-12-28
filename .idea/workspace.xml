@@ -4,7 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d666a5f9-d4d1-413a-9e07-61c760fcd397" name="Changes" comment="Working Framework" />
+    <list default="true" id="d666a5f9-d4d1-413a-9e07-61c760fcd397" name="Changes" comment="Working Framework">
+      <change afterPath="$PROJECT_DIR$/src/test/java/CRUD/TC_Integration_Positive.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jenkinsfile" beforeDir="false" afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/CRUD/TC_Integration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/CRUD/TC_Integration_Negative.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -82,7 +88,7 @@
       <recent name="C:\Users\Abhilash Sharma\IdeaProjects\APIAutomationFramework\src\main\java\Resources" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.TC_Integration">
+  <component name="RunManager" selected="TestNG.TC_Integration_Negative">
     <configuration name="Scenario: Create the booking,update it and then retrieve the updated booking details" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="5" />
       <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/Updatebooking.feature" />
@@ -103,7 +109,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TC_Integration" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="TC_Integration_Negative" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="APIAutomationFramework" />
       <extension name="coverage">
         <pattern>
@@ -112,7 +118,7 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="CRUD" />
-      <option name="MAIN_CLASS_NAME" value="CRUD.TC_Integration" />
+      <option name="MAIN_CLASS_NAME" value="CRUD.TC_Integration_Negative" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -173,7 +179,7 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="TestNG.TC_Integration" />
+        <item itemvalue="TestNG.TC_Integration_Negative" />
         <item itemvalue="TestNG.Testrunner4" />
         <item itemvalue="TestNG.Testrunner3" />
         <item itemvalue="Cucumber Java.Scenario: Create the booking,update it and then retrieve the updated booking details" />
@@ -304,7 +310,7 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-field">
-          <url>file://$PROJECT_DIR$/src/test/java/CRUD/TC_Integration.java</url>
+          <url>file://$PROJECT_DIR$/src/test/java/CRUD/TC_Integration_Negative.java</url>
           <line>83</line>
           <properties field="log" class="CRUD.TC_Integration" />
           <option name="timeStamp" value="11" />

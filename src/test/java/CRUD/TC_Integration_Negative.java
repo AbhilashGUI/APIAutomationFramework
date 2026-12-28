@@ -12,7 +12,7 @@ import org.testng.annotations.Test;
 import org.apache.logging.log4j.LogManager;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
-public class TC_Integration extends BaseTest {
+public class TC_Integration_Negative extends BaseTest {
 
     String token;
     String bookingid;
@@ -20,7 +20,7 @@ public class TC_Integration extends BaseTest {
 
     // Get a Token - Extract the Token
 
-    private static final Logger log = LogManager.getLogger(TC_Integration.class);
+    private static final Logger log = LogManager.getLogger(TC_Integration_Negative.class);
 
 
     // Create a Booking

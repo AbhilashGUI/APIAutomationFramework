@@ -4,7 +4,7 @@
 <suite name="API Automation Suite">
     <test name="CRUD Integration Tests">
         <classes>
-            <class name="CRUD.TC_Integration"/>
+            <class name="CRUD.TC_Integration_Negative"/>
         </classes>
     </test>
 </suite>
