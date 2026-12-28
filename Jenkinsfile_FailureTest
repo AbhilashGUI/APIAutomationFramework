@@ -31,7 +31,7 @@ pipeline {
                             mvn clean test -Dsurefire.suiteXmlFiles=testng.xml
                         '''
 
-                        bat 'exit /b 1'
+
             }
         }
     }
@@ -48,5 +48,18 @@ pipeline {
                    resultPolicy: 'LEAVE_AS_IS',
                    results: [[path: 'allure-results']]
         }
+    }
+}
+post {
+    success {
+        echo 'Pipeline completed successfully!'
+    }
+
+    failure {
+        echo 'Pipeline failed. Please check the console output.'
+    }
+
+    always {
+        echo 'Pipeline execution has finished.'
     }
 }
